@@ -1,0 +1,18 @@
+:root{color-scheme:light;--bg:#fff;--fg:#15252a;--mut:#56706a;--acc:#2438c4;--line:#cdd3d0;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#101516;--fg:#e8eeec;--mut:#9bb0aa;--acc:#93a4ff;--line:#313c3b}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101516;--fg:#e8eeec;--mut:#9bb0aa;--acc:#93a4ff;--line:#313c3b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 Newsreader,Georgia,serif}
+a{color:var(--fg);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:5px}a:hover{color:var(--acc)}
+.wrap{display:grid;grid-template-columns:313px minmax(0,1fr);column-gap:90px;max-width:1392px;margin:auto;padding:72px 24px}
+aside,h1,h2,h3,.m,.row>b{font-family:Archivo,system-ui,sans-serif}
+aside{position:sticky;top:40px;align-self:start;font-size:15px;line-height:1.5}
+aside img{width:140px;height:140px;object-fit:cover;border-radius:50%;border:1px solid var(--line)}aside h3{font-size:20px;font-weight:600;margin:20px 0 8px}
+aside ul,aside ol{list-style:none;padding:0}aside ul{margin:28px 0;line-height:2}aside ol{border-top:1px solid var(--line);padding-top:20px}
+aside ol a{display:block;padding:7px 18px;border-left:2px solid transparent;text-decoration:none;color:var(--mut)}aside ol a.on{border-color:var(--acc);color:var(--fg);font-weight:600}
+main{min-width:0}main>p{max-width:760px}
+h1{font-size:clamp(30px,3.2vw,46px);line-height:1.12;letter-spacing:-.02em;font-weight:500;margin:-8px 0 48px;max-width:700px}
+h2{font-size:17px;color:var(--mut);border-top:1px solid var(--line);margin:80px 0 24px;padding-top:24px}h3{font-size:18px;margin:24px 0 0}
+.m{color:var(--mut);font-size:.8em}.row{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);max-width:830px}.row>b{font-weight:400;font-size:16px;color:var(--mut)}
+.top{display:flex;justify-content:space-between;gap:24px}.top svg{width:70px;height:110px;flex:none;color:var(--acc)}
+@media(max-width:900px){.wrap{display:block;padding:32px 20px}aside{position:static;margin-bottom:40px}.top>div{display:none}.row{grid-template-columns:90px 1fr}}
+.row img{display:block;max-width:220px;width:100%;margin-bottom:6px;border-radius:6px}
