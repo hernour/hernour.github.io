@@ -6,7 +6,7 @@ const pubs=[
  [2026, "<a href='https://doi.org/10.17531/ein/242316'>Advanced Intelligent Diagnostic Approach for Induction Machines, based on Experimental Analysis of Residual Mechanical Vibrations for Detection and Classification of Incipient Faults</a>",
   "S. Sghiouri, H. Sabir, A. Chalh, M. Ouassaid, <b>N. Herbaz</b>, M. Bezza.<br><i>Eksploatacja i Niezawodność – Maintenance and Reliability</i><br><img src='images/moteur.png' alt='Schematic of the experiment (CC BY 4.0)'>"],
  [2025, "<a href='https://doi.org/10.11591/ijece.v15i6.pp5162-5172'>Smart wearable glove for enhanced human-robot interaction using multi-sensor fusion and machine learning</a>",
-  "<b>N. Herbaz</b>, H. El Idrissi, H. Sabir, A. Badri.<br><i>IJECE</i> 15(6), 5162–5172"],
+  "<b>N. Herbaz</b>, H. El Idrissi, H. Sabir, A. Badri.<br><i>IJECE</i> 15(6), 5162–5172<br><img src='images/robot.png' alt='human-robot interaction'>"],
  [2025, "<a href='https://doi.org/10.1109/IRASET64571.2025.11008042'>Early Detection of Induction Machines Fault Using Vibration-Based Analysis under COMSOL Multiphysics within a Preventive Maintenance Framework</a>",
   "H. Sabir, M. Ouassaid, <b>N. Herbaz</b>, N. Ngote, M. El Khaili, A. Abid.<br><i>IRASET 2025</i>"],
  [2024, "<a href='https://doi.org/10.1007/978-3-031-46335-8_8'>A Novel Approach for Recognition and Classification of Hand Gesture Using Deep Convolution Neural Networks</a>",
