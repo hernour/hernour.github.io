@@ -12,7 +12,7 @@ const pubs=[
  [2024, "<a href='https://doi.org/10.1007/978-3-031-46335-8_8'>A Novel Approach for Recognition and Classification of Hand Gesture Using Deep Convolution Neural Networks</a>",
   "<b>N. Herbaz</b>, H. El Idrissi, A. Badri.<br><i>ISPR 2023, CCIS 1940, Springer</i>, 90–105"],
  [2023, "<a href='https://doi.org/10.1109/SITA60746.2023.10373734'>Deep Learning Empowered Hand Gesture Recognition: using YOLO Techniques</a>",
-  "<b>N. Herbaz</b>, H. El Idrissi, A. Badri.<br><i>SITA 2023, IEEE</i>"],
+  "<b>N. Herbaz</b>, H. El Idrissi, A. Badri.<br><i>SITA 2023, IEEE</i><br><img src='images/Yolo.png' alt='Yolo diagram'>"],
  [2022, "<a href='https://doi.org/10.13052/jicts2245-800X.1033'>A Moroccan Sign Language Recognition Algorithm Using a Convolution Neural Network</a>",
   "<b>N. Herbaz</b>, H. El Idrissi, A. Badri.<br><i>Journal of ICT Standardization</i> 10(3), 411–426<br><img src='images/11CNN.png' alt='CNN diagram'>"]];
 const talks=["2025|Development of an Embedded Smart Glove System for Hand Gesture Recognition|MAIA, Tetouan",
