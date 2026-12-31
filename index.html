@@ -95,4 +95,17 @@ aside ul.icones a:hover{color:var(--acc)}
 
 </main></div>
 <script src="data.js"></script>
-<script src="script.js"></script></body></html>
+<script src="script.js"></script>
+<script>
+const photos = ["images/photo.jpg", "images/photo1.jpg", "images/photo2.jpg", "images/photo3.jpg""images/photo4.jpg"];
+const img = document.querySelector("aside img");
+let n = 0;
+function suivante() {
+  n = (n + 1) % photos.length;
+  img.src = photos[n];
+}
+img.style.cursor = "pointer";
+img.addEventListener("click", suivante);
+setInterval(suivante, 4000);
+</script>
+</body></html>
