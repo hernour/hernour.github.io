@@ -10,7 +10,7 @@ const pubs=[
  [2025, "<a href='https://doi.org/10.1109/IRASET64571.2025.11008042'>Early Detection of Induction Machines Fault Using Vibration-Based Analysis under COMSOL Multiphysics within a Preventive Maintenance Framework</a>",
   "H. Sabir, M. Ouassaid, <b>N. Herbaz</b>, N. Ngote, M. El Khaili, A. Abid.<br><i>IRASET 2025</i>"],
  [2024, "<a href='https://doi.org/10.1007/978-3-031-46335-8_8'>A Novel Approach for Recognition and Classification of Hand Gesture Using Deep Convolution Neural Networks</a>",
-  "<b>N. Herbaz</b>, H. El Idrissi, A. Badri.<br><i>ISPR 2023, CCIS 1940, Springer</i>, 90–105"],
+  "<b>N. Herbaz</b>, H. El Idrissi, A. Badri.<br><i>ISPR 2023, CCIS 1940, Springer</i>, 90–105<br><img src='images/VGGNet.png' alt='VGGNet diagram'>"],
  [2023, "<a href='https://doi.org/10.1109/SITA60746.2023.10373734'>Deep Learning Empowered Hand Gesture Recognition: using YOLO Techniques</a>",
   "<b>N. Herbaz</b>, H. El Idrissi, A. Badri.<br><i>SITA 2023, IEEE</i><br><img src='images/Yolo.png' alt='Yolo diagram'>"],
  [2022, "<a href='https://doi.org/10.13052/jicts2245-800X.1033'>A Moroccan Sign Language Recognition Algorithm Using a Convolution Neural Network</a>",
