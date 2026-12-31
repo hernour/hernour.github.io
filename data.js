@@ -14,7 +14,8 @@ const pubs=[
  [2023, "<a href='https://doi.org/10.1109/SITA60746.2023.10373734'>Deep Learning Empowered Hand Gesture Recognition: using YOLO Techniques</a>",
   "<b>N. Herbaz</b>, H. El Idrissi, A. Badri.<br><i>SITA 2023, IEEE</i>"],
  [2022, "<a href='https://doi.org/10.13052/jicts2245-800X.1033'>A Moroccan Sign Language Recognition Algorithm Using a Convolution Neural Network</a>",
-  "<b>N. Herbaz</b>, H. El Idrissi, A. Badri.<br><i>Journal of ICT Standardization</i> 10(3), 411–426"]];const talks=["2025|Development of an Embedded Smart Glove System for Hand Gesture Recognition|MAIA, Tetouan",
+  "<b>N. Herbaz</b>, H. El Idrissi, A. Badri.<br><i>Journal of ICT Standardization</i> 10(3), 411–426"]];
+const talks=["2025|Development of an Embedded Smart Glove System for Hand Gesture Recognition|MAIA, Tetouan",
  "2025|Enhanced Sign Language Recognition with Deep Neural Network Models|ICMICSA, Khouribga",
  "2025|Sensor Fusion and Machine Learning-Based Framework for Sign Language Recognition Using a Smart Glove|ICMICSA, Khouribga",
  "2024|Smart Wearable Glove for Enhanced Human-Robot Interaction Using Multi-Sensor Fusion and Machine Learning|ICESST, Dakhla",
